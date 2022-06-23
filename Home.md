@@ -8,3 +8,6 @@ This will be an app for users to organize and share pictures of their precious f
 ### [Features List](https://github.com/akoven/Pupperz/wiki/Feature-List)
 
 * features for the Pupperz website
+
+### [Pupperz state of shape](https://github.com/akoven/Pupperz/wiki/State-of-Shape)
+* state of shape for Pupperz
