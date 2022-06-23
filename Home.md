@@ -1,3 +1,8 @@
 Welcome to the Pupperz wiki!
 
 This will be an app for users to organize and share pictures of their precious fur babies.
+
+[Database Schema](https://github.com/akoven/Pupperz/wiki/Database-Schema)
+* psql database schema for Pupperz
+
+
